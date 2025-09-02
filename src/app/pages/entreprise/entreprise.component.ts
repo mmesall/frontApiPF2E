@@ -1,5 +1,4 @@
 import { Component, OnInit } from '@angular/core';
-import { EntrepriseService } from '../../services/entreprise.service';
 import { Entreprise } from '../../models/entreprise';
 import { Router } from '@angular/router';
 
@@ -13,42 +12,42 @@ export class EntrepriseComponent implements OnInit {
   error?: string;
   pagination: any;
 
-  constructor(private api: EntrepriseService, private router: Router) {}
+  constructor( private router: Router) {}
 
   ngOnInit(): void {
-    this.load();
+    // this.load();
   }
 
-  load(page: number = 1): void {
-    this.loading = true;
-    this.api.getAll().subscribe({
-      next: res => {
-        this.entreprises = res.data;
-        this.pagination = res;
-        this.loading = false;
-      },
-      error: () => {
-        this.error = 'Erreur de chargement';
-        this.loading = false;
-      }
-    });
-  }
+  // load(page: number = 1): void {
+  //   this.loading = true;
+  //   this.api.getAll().subscribe({
+  //     next: res => {
+  //       this.entreprises = res.data;
+  //       this.pagination = res;
+  //       this.loading = false;
+  //     },
+  //     error: () => {
+  //       this.error = 'Erreur de chargement';
+  //       this.loading = false;
+  //     }
+  //   });
+  // }
 
-  add() { this.router.navigate(['/entreprises/new']); }
-  edit(id?: number) { if (id) this.router.navigate(['/entreprises', id, 'edit']); }
+  // add() { this.router.navigate(['/entreprises/new']); }
+  // edit(id?: number) { if (id) this.router.navigate(['/entreprises', id, 'edit']); }
 
-  remove(id?: number) {
-    if (!id) return;
-    if (!confirm('Supprimer cette entreprise ?')) return;
-    this.api.delete(id).subscribe(() => this.load());
-  }
+  // remove(id?: number) {
+  //   if (!id) return;
+  //   if (!confirm('Supprimer cette entreprise ?')) return;
+  //   this.api.delete(id).subscribe(() => this.load());
+  // }
 
-  toggleActive(e: Entreprise) {
-    if (!e.id) return;
-    if (e.est_actif) {
-      this.api.disable(e.id).subscribe(() => e.est_actif = false);
-    } else {
-      this.api.enable(e.id).subscribe(() => e.est_actif = true);
-    }
-  }
+  // toggleActive(e: Entreprise) {
+  //   if (!e.id) return;
+  //   if (e.est_actif) {
+  //     this.api.disable(e.id).subscribe(() => e.est_actif = false);
+  //   } else {
+  //     this.api.enable(e.id).subscribe(() => e.est_actif = true);
+  //   }
+  // }
 }
