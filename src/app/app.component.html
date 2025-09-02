@@ -1,28 +1,77 @@
 <!-- Home Page Template -->
 <div class="home-container">
+
+  <nav class="navbar navbar-expand-lg navbar-light bg-light"> 
+  <div class="container-fluid"> 
+    <a class="navbar-brand" href="#">Test Api PF2E</a> 
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"  
+data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" 
+ aria-expanded="false" aria-label="Toggle navigation"> 
+      <span class="navbar-toggler-icon"></span> 
+    </button> 
+    <div class="collapse navbar-collapse" id="navbarSupportedContent"> 
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0"> 
+        <li class="nav-item"> 
+          <a class="nav-link active" aria-current="page" href="#">Home</a> 
+        </li> 
+       
+        <li class="nav-item dropdown"> 
+          <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" 
+            role="button" data-bs-toggle="dropdown" aria-expanded="false"> 
+            Ressources 
+          </a> 
+          <ul class="dropdown-menu" aria-labelledby="navbarDropdown"> 
+            <li><a class="dropdown-item" routerLink="etablissements">Etablissements</a></li> 
+            <li><a class="dropdown-item" routerLink="entreprises">Entreprises</a></li> 
+            <li><a class="dropdown-item" routerLink="metiers">Métiers</a></li>
+          </ul> 
+        </li> 
+      </ul> 
+ 
+      <!-- <ul class="navbar-nav ms-auto m-2" >       
+        <li class="nav-item dropdown"> 
+          <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" 
+role="button" data-bs-toggle="dropdown" aria-expanded="false"> 
+            [username] 
+          </a> 
+          <ul class="dropdown-menu" aria-labelledby="navbarDropdown"> 
+            <li><a class="dropdown-item" href="#">Login</a></li> 
+            <li><a class="dropdown-item" href="#">Logout</a></li> 
+            <li><a class="dropdown-item" href="#">Profile</a></li> 
+          </ul> 
+        </li> 
+      </ul>  -->
+      </div> 
+  </div> 
+  </nav> 
+
+
   <header class="home-header">
     <h1>Bienvenue sur l'interface de test ApiPF2E</h1>
     <p>Votre portail vers les ressources de l'API PF2E</p>
   </header>
-  <section class="features">
-    <div class="feature-card">
-      <h2>Etablissements</h2>
-      <p>Découvrez et gérez les établissements présents sur la plateforme PF2E.</p>
-    </div>
-    <div class="feature-card">
-      <h2>Entreprises</h2>
-      <p>Explorez les entreprises partenaires du projet et accédez à leurs informations détaillées.</p>
-    </div>
-    <div class="feature-card">
-      <h2>Metiers</h2>
-      <p>Consultez les métiers disponibles, leurs descriptions et les compétences associées pour mieux orienter vos projets.</p>
-    </div>
-  </section>
+
+ <section class="features">
+  <div class="feature-card" routerLink="/etablissements">
+    <h2>Etablissements</h2>
+    <p>Découvrez et gérez les établissements présents sur la plateforme PF2E.</p>
+  </div>
+
+  <div class="feature-card" routerLink="/entreprises">
+    <h2>Entreprises</h2>
+    <p>Explorez les entreprises partenaires du projet et accédez à leurs informations détaillées.</p>
+  </div>
+
+  <div class="feature-card" routerLink="/metiers">
+    <h2>Metiers</h2>
+    <p>Consultez les métiers disponibles, leurs descriptions et les compétences associées pour mieux orienter vos projets.</p>
+  </div>
+</section>
+
+
   <footer class="home-footer">
-    <p>&copy; 2024 FrontApiPF2E. All rights reserved.</p>
+    <p>&copy; 2025 CI/MFPT. All rights reserved.</p>
   </footer>
 </div>
-
-
 
 <router-outlet/>

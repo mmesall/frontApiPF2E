@@ -30,13 +30,14 @@
   margin: 3rem 1rem;
 }
 .feature-card {
-  background: #fff;
+   background: #fff;
   border-radius: 1rem;
   box-shadow: 0 2px 8px rgba(99,102,241,0.08);
   padding: 2rem;
   max-width: 300px;
   text-align: center;
-  transition: transform 0.2s;
+  transition: transform 0.2s, box-shadow 0.2s;
+  cursor: pointer; /* ✅ rend la carte cliquable */
 }
 .feature-card:hover {
   transform: translateY(-8px) scale(1.03);
