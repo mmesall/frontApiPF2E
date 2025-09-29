@@ -1,0 +1,66 @@
+
+.home-container {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: linear-gradient(135deg, #f8fafc 0%, #e0e7ff 100%);
+  min-height: 100vh;
+  padding: 0;
+  margin: 0;
+}
+.home-header {
+  text-align: center;
+  padding: 3rem 1rem 2rem 1rem;
+  background: #6366f1;
+  color: #fff;
+  border-radius: 0 0 2rem 2rem;
+  box-shadow: 0 4px 16px rgba(99,102,241,0.1);
+}
+.home-header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+}
+.home-header p {
+  font-size: 1.2rem;
+  opacity: 0.9;
+}
+.features {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+  margin: 3rem 1rem;
+}
+.feature-card {
+   background: #fff;
+  border-radius: 1rem;
+  box-shadow: 0 2px 8px rgba(99,102,241,0.08);
+  padding: 2rem;
+  max-width: 300px;
+  text-align: center;
+  transition: transform 0.2s, box-shadow 0.2s;
+  cursor: pointer; /* ✅ rend la carte cliquable */
+}
+.feature-card:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 8px 24px rgba(99,102,241,0.15);
+}
+.feature-card h2 {
+  color: #6366f1;
+  margin-bottom: 0.5rem;
+}
+.feature-card p {
+  color: #374151;
+  font-size: 1rem;
+}
+.home-footer {
+  text-align: center;
+  padding: 2rem 1rem 1rem 1rem;
+  color: #6366f1;
+  font-size: 1rem;
+  background: none;
+}
+@media (max-width: 900px) {
+  .features {
+    flex-direction: column;
+    align-items: center;
+  }
+}
